@@ -94,6 +94,6 @@ The resulting `build/RolloutLab_Real_Failure_Comparison.html` includes all four 
 
 ## Provenance
 
-This repo consolidates source code and data from the RolloutLab capstone experiments, with implementation and documentation developed using substantial AI assistance. See [`docs/PROVENANCE.md`](docs/PROVENANCE.md) for exact stage/source mapping. SmolVLA, LeRobot, LIBERO and MuJoCo are **external** projects. The original project title was RolloutLab; the resume-facing title VLATrace refers to the same project.
+This repo consolidates source code and data from the RolloutLab capstone experiments, with implementation and documentation developed using substantial AI assistance. See [`docs/PROVENANCE.md`](docs/PROVENANCE.md) for exact stage/source mapping. SmolVLA, LeRobot, LIBERO and MuJoCo are **external** projects. The original project title was RolloutLab, VLATrace refers to the same project.
 
 **License:** No open-source license has been chosen. Please select one before inviting external code reuse.
