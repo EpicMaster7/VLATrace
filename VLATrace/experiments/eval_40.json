@@ -1,0 +1,1122 @@
+[
+  {
+    "case": "nominal",
+    "seed": 0,
+    "task": "red->green",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "case": "nominal",
+    "seed": 1,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "nominal",
+    "seed": 2,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "nominal",
+    "seed": 3,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "case": "nominal",
+    "seed": 4,
+    "task": "red->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "nominal",
+    "seed": 5,
+    "task": "blue->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "nominal",
+    "seed": 6,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "nominal",
+    "seed": 7,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "nominal",
+    "seed": 8,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "nominal",
+    "seed": 9,
+    "task": "blue->green",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "case": "nominal",
+    "seed": 10,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "nominal",
+    "seed": 11,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "nominal",
+    "seed": 12,
+    "task": "red->green",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "nominal",
+    "seed": 13,
+    "task": "blue->green",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "nominal",
+    "seed": 14,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "nominal",
+    "seed": 15,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "nominal",
+    "seed": 16,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "nominal",
+    "seed": 17,
+    "task": "blue->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "nominal",
+    "seed": 18,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "nominal",
+    "seed": 19,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "nominal",
+    "seed": 20,
+    "task": "red->green",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "nominal",
+    "seed": 21,
+    "task": "blue->green",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "nominal",
+    "seed": 22,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "nominal",
+    "seed": 23,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "nominal",
+    "seed": 24,
+    "task": "red->green",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "nominal",
+    "seed": 25,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "nominal",
+    "seed": 26,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "nominal",
+    "seed": 27,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "nominal",
+    "seed": 28,
+    "task": "red->green",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "nominal",
+    "seed": 29,
+    "task": "blue->green",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "case": "nominal",
+    "seed": 30,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "nominal",
+    "seed": 31,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "nominal",
+    "seed": 32,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "nominal",
+    "seed": 33,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "nominal",
+    "seed": 34,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "nominal",
+    "seed": 35,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "nominal",
+    "seed": 36,
+    "task": "red->green",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "case": "nominal",
+    "seed": 37,
+    "task": "blue->green",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "nominal",
+    "seed": 38,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "nominal",
+    "seed": 39,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "shift",
+    "seed": 0,
+    "task": "red->green",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "shift",
+    "seed": 1,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "shift",
+    "seed": 2,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "shift",
+    "seed": 3,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "case": "shift",
+    "seed": 4,
+    "task": "red->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "shift",
+    "seed": 5,
+    "task": "blue->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "shift",
+    "seed": 6,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "shift",
+    "seed": 7,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "shift",
+    "seed": 8,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "shift",
+    "seed": 9,
+    "task": "blue->green",
+    "success": true,
+    "steps": 24
+  },
+  {
+    "case": "shift",
+    "seed": 10,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "shift",
+    "seed": 11,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "shift",
+    "seed": 12,
+    "task": "red->green",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "shift",
+    "seed": 13,
+    "task": "blue->green",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "shift",
+    "seed": 14,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "shift",
+    "seed": 15,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "shift",
+    "seed": 16,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "shift",
+    "seed": 17,
+    "task": "blue->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "shift",
+    "seed": 18,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "shift",
+    "seed": 19,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "shift",
+    "seed": 20,
+    "task": "red->green",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "shift",
+    "seed": 21,
+    "task": "blue->green",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "shift",
+    "seed": 22,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "shift",
+    "seed": 23,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "shift",
+    "seed": 24,
+    "task": "red->green",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "shift",
+    "seed": 25,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "shift",
+    "seed": 26,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "shift",
+    "seed": 27,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "shift",
+    "seed": 28,
+    "task": "red->green",
+    "success": true,
+    "steps": 24
+  },
+  {
+    "case": "shift",
+    "seed": 29,
+    "task": "blue->green",
+    "success": true,
+    "steps": 28
+  },
+  {
+    "case": "shift",
+    "seed": 30,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "shift",
+    "seed": 31,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "shift",
+    "seed": 32,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "shift",
+    "seed": 33,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "shift",
+    "seed": 34,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "shift",
+    "seed": 35,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "shift",
+    "seed": 36,
+    "task": "red->green",
+    "success": true,
+    "steps": 26
+  },
+  {
+    "case": "shift",
+    "seed": 37,
+    "task": "blue->green",
+    "success": true,
+    "steps": 28
+  },
+  {
+    "case": "shift",
+    "seed": 38,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "shift",
+    "seed": 39,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "long_chunk",
+    "seed": 0,
+    "task": "red->green",
+    "success": true,
+    "steps": 34
+  },
+  {
+    "case": "long_chunk",
+    "seed": 1,
+    "task": "blue->green",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "long_chunk",
+    "seed": 2,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 30
+  },
+  {
+    "case": "long_chunk",
+    "seed": 3,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 35
+  },
+  {
+    "case": "long_chunk",
+    "seed": 4,
+    "task": "red->green",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "case": "long_chunk",
+    "seed": 5,
+    "task": "blue->green",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "case": "long_chunk",
+    "seed": 6,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 29
+  },
+  {
+    "case": "long_chunk",
+    "seed": 7,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "case": "long_chunk",
+    "seed": 8,
+    "task": "red->green",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "long_chunk",
+    "seed": 9,
+    "task": "blue->green",
+    "success": true,
+    "steps": 37
+  },
+  {
+    "case": "long_chunk",
+    "seed": 10,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 29
+  },
+  {
+    "case": "long_chunk",
+    "seed": 11,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "long_chunk",
+    "seed": 12,
+    "task": "red->green",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "case": "long_chunk",
+    "seed": 13,
+    "task": "blue->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "long_chunk",
+    "seed": 14,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "long_chunk",
+    "seed": 15,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 29
+  },
+  {
+    "case": "long_chunk",
+    "seed": 16,
+    "task": "red->green",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "long_chunk",
+    "seed": 17,
+    "task": "blue->green",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "long_chunk",
+    "seed": 18,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "long_chunk",
+    "seed": 19,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "long_chunk",
+    "seed": 20,
+    "task": "red->green",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "long_chunk",
+    "seed": 21,
+    "task": "blue->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "long_chunk",
+    "seed": 22,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "case": "long_chunk",
+    "seed": 23,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "case": "long_chunk",
+    "seed": 24,
+    "task": "red->green",
+    "success": true,
+    "steps": 35
+  },
+  {
+    "case": "long_chunk",
+    "seed": 25,
+    "task": "blue->green",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "long_chunk",
+    "seed": 26,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "case": "long_chunk",
+    "seed": 27,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "case": "long_chunk",
+    "seed": 28,
+    "task": "red->green",
+    "success": true,
+    "steps": 36
+  },
+  {
+    "case": "long_chunk",
+    "seed": 29,
+    "task": "blue->green",
+    "success": true,
+    "steps": 36
+  },
+  {
+    "case": "long_chunk",
+    "seed": 30,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "long_chunk",
+    "seed": 31,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "long_chunk",
+    "seed": 32,
+    "task": "red->green",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "long_chunk",
+    "seed": 33,
+    "task": "blue->green",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "long_chunk",
+    "seed": 34,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "case": "long_chunk",
+    "seed": 35,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "long_chunk",
+    "seed": 36,
+    "task": "red->green",
+    "success": true,
+    "steps": 34
+  },
+  {
+    "case": "long_chunk",
+    "seed": 37,
+    "task": "blue->green",
+    "success": true,
+    "steps": 36
+  },
+  {
+    "case": "long_chunk",
+    "seed": 38,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "long_chunk",
+    "seed": 39,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "case": "lag",
+    "seed": 0,
+    "task": "red->green",
+    "success": true,
+    "steps": 33
+  },
+  {
+    "case": "lag",
+    "seed": 1,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "lag",
+    "seed": 2,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 25
+  },
+  {
+    "case": "lag",
+    "seed": 3,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 39
+  },
+  {
+    "case": "lag",
+    "seed": 4,
+    "task": "red->green",
+    "success": true,
+    "steps": 30
+  },
+  {
+    "case": "lag",
+    "seed": 5,
+    "task": "blue->green",
+    "success": true,
+    "steps": 29
+  },
+  {
+    "case": "lag",
+    "seed": 6,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 25
+  },
+  {
+    "case": "lag",
+    "seed": 7,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "lag",
+    "seed": 8,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "lag",
+    "seed": 9,
+    "task": "blue->green",
+    "success": true,
+    "steps": 41
+  },
+  {
+    "case": "lag",
+    "seed": 10,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 25
+  },
+  {
+    "case": "lag",
+    "seed": 11,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "lag",
+    "seed": 12,
+    "task": "red->green",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "lag",
+    "seed": 13,
+    "task": "blue->green",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "lag",
+    "seed": 14,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 29
+  },
+  {
+    "case": "lag",
+    "seed": 15,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "lag",
+    "seed": 16,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "lag",
+    "seed": 17,
+    "task": "blue->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "lag",
+    "seed": 18,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 25
+  },
+  {
+    "case": "lag",
+    "seed": 19,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "lag",
+    "seed": 20,
+    "task": "red->green",
+    "success": true,
+    "steps": 27
+  },
+  {
+    "case": "lag",
+    "seed": 21,
+    "task": "blue->green",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "lag",
+    "seed": 22,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "lag",
+    "seed": 23,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "lag",
+    "seed": 24,
+    "task": "red->green",
+    "success": true,
+    "steps": 37
+  },
+  {
+    "case": "lag",
+    "seed": 25,
+    "task": "blue->green",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "lag",
+    "seed": 26,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "lag",
+    "seed": 27,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "lag",
+    "seed": 28,
+    "task": "red->green",
+    "success": true,
+    "steps": 38
+  },
+  {
+    "case": "lag",
+    "seed": 29,
+    "task": "blue->green",
+    "success": true,
+    "steps": 41
+  },
+  {
+    "case": "lag",
+    "seed": 30,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "lag",
+    "seed": 31,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "lag",
+    "seed": 32,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "lag",
+    "seed": 33,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "lag",
+    "seed": 34,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 25
+  },
+  {
+    "case": "lag",
+    "seed": 35,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 26
+  },
+  {
+    "case": "lag",
+    "seed": 36,
+    "task": "red->green",
+    "success": true,
+    "steps": 33
+  },
+  {
+    "case": "lag",
+    "seed": 37,
+    "task": "blue->green",
+    "success": true,
+    "steps": 38
+  },
+  {
+    "case": "lag",
+    "seed": 38,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "lag",
+    "seed": 39,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 29
+  }
+]

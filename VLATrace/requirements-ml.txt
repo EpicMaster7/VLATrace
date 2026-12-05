@@ -1,0 +1,7 @@
+# Additional packages for the learned visual waypoint experiment.
+# Use a PyTorch build appropriate to your platform (CPU/CUDA/MPS).
+torch>=2.1
+numpy>=1.25
+Pillow>=10
+matplotlib>=3.7
+pytest>=8

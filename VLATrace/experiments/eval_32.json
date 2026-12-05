@@ -1,0 +1,1346 @@
+[
+  {
+    "case": "nominal",
+    "seed": 0,
+    "task": "red->green",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "case": "nominal",
+    "seed": 1,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "nominal",
+    "seed": 2,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "nominal",
+    "seed": 3,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "case": "nominal",
+    "seed": 4,
+    "task": "red->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "nominal",
+    "seed": 5,
+    "task": "blue->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "nominal",
+    "seed": 6,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "nominal",
+    "seed": 7,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "nominal",
+    "seed": 8,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "nominal",
+    "seed": 9,
+    "task": "blue->green",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "case": "nominal",
+    "seed": 10,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "nominal",
+    "seed": 11,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "nominal",
+    "seed": 12,
+    "task": "red->green",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "nominal",
+    "seed": 13,
+    "task": "blue->green",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "nominal",
+    "seed": 14,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "nominal",
+    "seed": 15,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "nominal",
+    "seed": 16,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "nominal",
+    "seed": 17,
+    "task": "blue->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "nominal",
+    "seed": 18,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "nominal",
+    "seed": 19,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "nominal",
+    "seed": 20,
+    "task": "red->green",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "nominal",
+    "seed": 21,
+    "task": "blue->green",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "nominal",
+    "seed": 22,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "nominal",
+    "seed": 23,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "nominal",
+    "seed": 24,
+    "task": "red->green",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "nominal",
+    "seed": 25,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "nominal",
+    "seed": 26,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "nominal",
+    "seed": 27,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "nominal",
+    "seed": 28,
+    "task": "red->green",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "nominal",
+    "seed": 29,
+    "task": "blue->green",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "case": "nominal",
+    "seed": 30,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "nominal",
+    "seed": 31,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "shift",
+    "seed": 0,
+    "task": "red->green",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "shift",
+    "seed": 1,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "shift",
+    "seed": 2,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "shift",
+    "seed": 3,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "case": "shift",
+    "seed": 4,
+    "task": "red->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "shift",
+    "seed": 5,
+    "task": "blue->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "shift",
+    "seed": 6,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "shift",
+    "seed": 7,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "shift",
+    "seed": 8,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "shift",
+    "seed": 9,
+    "task": "blue->green",
+    "success": true,
+    "steps": 24
+  },
+  {
+    "case": "shift",
+    "seed": 10,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "shift",
+    "seed": 11,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "shift",
+    "seed": 12,
+    "task": "red->green",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "shift",
+    "seed": 13,
+    "task": "blue->green",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "shift",
+    "seed": 14,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "shift",
+    "seed": 15,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "shift",
+    "seed": 16,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "shift",
+    "seed": 17,
+    "task": "blue->green",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "shift",
+    "seed": 18,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "shift",
+    "seed": 19,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "shift",
+    "seed": 20,
+    "task": "red->green",
+    "success": true,
+    "steps": 24
+  },
+  {
+    "case": "shift",
+    "seed": 21,
+    "task": "blue->green",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "case": "shift",
+    "seed": 22,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "shift",
+    "seed": 23,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "shift",
+    "seed": 24,
+    "task": "red->green",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "shift",
+    "seed": 25,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "shift",
+    "seed": 26,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "shift",
+    "seed": 27,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "shift",
+    "seed": 28,
+    "task": "red->green",
+    "success": true,
+    "steps": 24
+  },
+  {
+    "case": "shift",
+    "seed": 29,
+    "task": "blue->green",
+    "success": true,
+    "steps": 28
+  },
+  {
+    "case": "shift",
+    "seed": 30,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "shift",
+    "seed": 31,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "stale_camera",
+    "seed": 0,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 1,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "stale_camera",
+    "seed": 2,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 3,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 4,
+    "task": "red->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "stale_camera",
+    "seed": 5,
+    "task": "blue->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "stale_camera",
+    "seed": 6,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 7,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "stale_camera",
+    "seed": 8,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "stale_camera",
+    "seed": 9,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 10,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 11,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "stale_camera",
+    "seed": 12,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 13,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 14,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 15,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 16,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "stale_camera",
+    "seed": 17,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 18,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 19,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "stale_camera",
+    "seed": 20,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 21,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 22,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "stale_camera",
+    "seed": 23,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "stale_camera",
+    "seed": 24,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 25,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "stale_camera",
+    "seed": 26,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "stale_camera",
+    "seed": 27,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "stale_camera",
+    "seed": 28,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 29,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "stale_camera",
+    "seed": 30,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "stale_camera",
+    "seed": 31,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 0,
+    "task": "red->green",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "case": "language_ablation",
+    "seed": 1,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 2,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 3,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 4,
+    "task": "red->green",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "case": "language_ablation",
+    "seed": 5,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 6,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 7,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 8,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "language_ablation",
+    "seed": 9,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 10,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 11,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 12,
+    "task": "red->green",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "case": "language_ablation",
+    "seed": 13,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 14,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 15,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 16,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "language_ablation",
+    "seed": 17,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 18,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 19,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 20,
+    "task": "red->green",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "language_ablation",
+    "seed": 21,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 22,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 23,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 24,
+    "task": "red->green",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "language_ablation",
+    "seed": 25,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 26,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 27,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 28,
+    "task": "red->green",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "language_ablation",
+    "seed": 29,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 30,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "language_ablation",
+    "seed": 31,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 0,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 1,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 2,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 3,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 4,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 5,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 6,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 7,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 8,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 9,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 10,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 11,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 12,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 13,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 14,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 15,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 16,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 17,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 18,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 19,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 20,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 21,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 22,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 23,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 24,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 25,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 26,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 27,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 28,
+    "task": "red->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 29,
+    "task": "blue->green",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 30,
+    "task": "red->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "camera_blackout",
+    "seed": 31,
+    "task": "blue->yellow",
+    "success": false,
+    "steps": 62
+  },
+  {
+    "case": "lag",
+    "seed": 0,
+    "task": "red->green",
+    "success": true,
+    "steps": 33
+  },
+  {
+    "case": "lag",
+    "seed": 1,
+    "task": "blue->green",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "case": "lag",
+    "seed": 2,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 25
+  },
+  {
+    "case": "lag",
+    "seed": 3,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 39
+  },
+  {
+    "case": "lag",
+    "seed": 4,
+    "task": "red->green",
+    "success": true,
+    "steps": 30
+  },
+  {
+    "case": "lag",
+    "seed": 5,
+    "task": "blue->green",
+    "success": true,
+    "steps": 29
+  },
+  {
+    "case": "lag",
+    "seed": 6,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 25
+  },
+  {
+    "case": "lag",
+    "seed": 7,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "lag",
+    "seed": 8,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "lag",
+    "seed": 9,
+    "task": "blue->green",
+    "success": true,
+    "steps": 41
+  },
+  {
+    "case": "lag",
+    "seed": 10,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 25
+  },
+  {
+    "case": "lag",
+    "seed": 11,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "lag",
+    "seed": 12,
+    "task": "red->green",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "lag",
+    "seed": 13,
+    "task": "blue->green",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "lag",
+    "seed": 14,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 29
+  },
+  {
+    "case": "lag",
+    "seed": 15,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "lag",
+    "seed": 16,
+    "task": "red->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "lag",
+    "seed": 17,
+    "task": "blue->green",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "case": "lag",
+    "seed": 18,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 25
+  },
+  {
+    "case": "lag",
+    "seed": 19,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "lag",
+    "seed": 20,
+    "task": "red->green",
+    "success": true,
+    "steps": 27
+  },
+  {
+    "case": "lag",
+    "seed": 21,
+    "task": "blue->green",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "case": "lag",
+    "seed": 22,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "lag",
+    "seed": 23,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "lag",
+    "seed": 24,
+    "task": "red->green",
+    "success": true,
+    "steps": 37
+  },
+  {
+    "case": "lag",
+    "seed": 25,
+    "task": "blue->green",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "case": "lag",
+    "seed": 26,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "case": "lag",
+    "seed": 27,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "case": "lag",
+    "seed": 28,
+    "task": "red->green",
+    "success": true,
+    "steps": 38
+  },
+  {
+    "case": "lag",
+    "seed": 29,
+    "task": "blue->green",
+    "success": true,
+    "steps": 41
+  },
+  {
+    "case": "lag",
+    "seed": 30,
+    "task": "red->yellow",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "case": "lag",
+    "seed": 31,
+    "task": "blue->yellow",
+    "success": true,
+    "steps": 22
+  }
+]

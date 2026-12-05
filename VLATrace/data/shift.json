@@ -1,0 +1,3681 @@
+{
+  "schema_version": "0.1-demo",
+  "id": "shift",
+  "title": "Failure \u00b7 stale perception",
+  "source": "synthetic_2d",
+  "synthetic": true,
+  "policy": "handwritten_chunked_controller (NOT VLA)",
+  "task": "Place the red block into the blue tray.",
+  "outcome": "failure",
+  "injected_fault": "object_shift",
+  "fps": 12,
+  "chunk_horizon": 8,
+  "dimensions": [
+    "x",
+    "y"
+  ],
+  "action_units": "normalized XY displacement / step",
+  "summary": {
+    "steps": 49,
+    "duration_sec": 4.08,
+    "chunks": 7,
+    "mean_action_gap": 0.0,
+    "max_observation_gap": 0.1566
+  },
+  "frames": [
+    {
+      "step": 0,
+      "timestamp": 0.0,
+      "state": {
+        "eef_xy": [
+          0.14696,
+          0.16947
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.01696,
+          0.02947
+        ],
+        "executed": [
+          0.01696,
+          0.02947
+        ],
+        "gripper_command": 0,
+        "chunk_id": 0,
+        "chunk_offset": 0,
+        "expected_eef_xy": [
+          0.14696,
+          0.16947
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.0,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.86632
+      }
+    },
+    {
+      "step": 1,
+      "timestamp": 0.0833,
+      "state": {
+        "eef_xy": [
+          0.16392,
+          0.19894
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.01696,
+          0.02947
+        ],
+        "executed": [
+          0.01696,
+          0.02947
+        ],
+        "gripper_command": 0,
+        "chunk_id": 0,
+        "chunk_offset": 1,
+        "expected_eef_xy": [
+          0.16393,
+          0.19893
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.0,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.83405
+      }
+    },
+    {
+      "step": 2,
+      "timestamp": 0.1667,
+      "state": {
+        "eef_xy": [
+          0.18088,
+          0.22841
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.01696,
+          0.02947
+        ],
+        "executed": [
+          0.01696,
+          0.02947
+        ],
+        "gripper_command": 0,
+        "chunk_id": 0,
+        "chunk_offset": 2,
+        "expected_eef_xy": [
+          0.18089,
+          0.2284
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.0,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.80192
+      }
+    },
+    {
+      "step": 3,
+      "timestamp": 0.25,
+      "state": {
+        "eef_xy": [
+          0.19784,
+          0.25788
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.01696,
+          0.02947
+        ],
+        "executed": [
+          0.01696,
+          0.02947
+        ],
+        "gripper_command": 0,
+        "chunk_id": 0,
+        "chunk_offset": 3,
+        "expected_eef_xy": [
+          0.19786,
+          0.25786
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.0,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.76996
+      }
+    },
+    {
+      "step": 4,
+      "timestamp": 0.3333,
+      "state": {
+        "eef_xy": [
+          0.2148,
+          0.28735
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.01696,
+          0.02947
+        ],
+        "executed": [
+          0.01696,
+          0.02947
+        ],
+        "gripper_command": 0,
+        "chunk_id": 0,
+        "chunk_offset": 4,
+        "expected_eef_xy": [
+          0.21482,
+          0.28733
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.0,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.73817
+      }
+    },
+    {
+      "step": 5,
+      "timestamp": 0.4167,
+      "state": {
+        "eef_xy": [
+          0.23176,
+          0.31682
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.01696,
+          0.02947
+        ],
+        "executed": [
+          0.01696,
+          0.02947
+        ],
+        "gripper_command": 0,
+        "chunk_id": 0,
+        "chunk_offset": 5,
+        "expected_eef_xy": [
+          0.23179,
+          0.31679
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.0,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.7066
+      }
+    },
+    {
+      "step": 6,
+      "timestamp": 0.5,
+      "state": {
+        "eef_xy": [
+          0.24872,
+          0.34629
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.01696,
+          0.02947
+        ],
+        "executed": [
+          0.01696,
+          0.02947
+        ],
+        "gripper_command": 0,
+        "chunk_id": 0,
+        "chunk_offset": 6,
+        "expected_eef_xy": [
+          0.24875,
+          0.34626
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.0,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.67525
+      }
+    },
+    {
+      "step": 7,
+      "timestamp": 0.5833,
+      "state": {
+        "eef_xy": [
+          0.26568,
+          0.37576
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.01696,
+          0.02947
+        ],
+        "executed": [
+          0.01696,
+          0.02947
+        ],
+        "gripper_command": 0,
+        "chunk_id": 0,
+        "chunk_offset": 7,
+        "expected_eef_xy": [
+          0.26572,
+          0.37572
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.0,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.64418
+      }
+    },
+    {
+      "step": 8,
+      "timestamp": 0.6667,
+      "state": {
+        "eef_xy": [
+          0.28266,
+          0.40522
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.01698,
+          0.02946
+        ],
+        "executed": [
+          0.01698,
+          0.02946
+        ],
+        "gripper_command": 0,
+        "chunk_id": 1,
+        "chunk_offset": 0,
+        "expected_eef_xy": [
+          0.28266,
+          0.40522
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.0,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.61341
+      }
+    },
+    {
+      "step": 9,
+      "timestamp": 0.75,
+      "state": {
+        "eef_xy": [
+          0.29964,
+          0.43468
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.01698,
+          0.02946
+        ],
+        "executed": [
+          0.01698,
+          0.02946
+        ],
+        "gripper_command": 0,
+        "chunk_id": 1,
+        "chunk_offset": 1,
+        "expected_eef_xy": [
+          0.29964,
+          0.43467
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.58299
+      }
+    },
+    {
+      "step": 10,
+      "timestamp": 0.8333,
+      "state": {
+        "eef_xy": [
+          0.31662,
+          0.46414
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.01698,
+          0.02946
+        ],
+        "executed": [
+          0.01698,
+          0.02946
+        ],
+        "gripper_command": 0,
+        "chunk_id": 1,
+        "chunk_offset": 2,
+        "expected_eef_xy": [
+          0.31662,
+          0.46413
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.553
+      }
+    },
+    {
+      "step": 11,
+      "timestamp": 0.9167,
+      "state": {
+        "eef_xy": [
+          0.31662,
+          0.46414
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.0,
+          0.0
+        ],
+        "executed": [
+          0.0,
+          0.0
+        ],
+        "gripper_command": 1,
+        "chunk_id": 1,
+        "chunk_offset": 3,
+        "expected_eef_xy": [
+          0.31662,
+          0.46413
+        ],
+        "predicted_holding": true,
+        "mode": "grasp"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.553
+      }
+    },
+    {
+      "step": 12,
+      "timestamp": 1.0,
+      "state": {
+        "eef_xy": [
+          0.34572,
+          0.48172
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.0291,
+          0.01758
+        ],
+        "executed": [
+          0.0291,
+          0.01758
+        ],
+        "gripper_command": 1,
+        "chunk_id": 1,
+        "chunk_offset": 4,
+        "expected_eef_xy": [
+          0.34572,
+          0.48171
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.519
+      }
+    },
+    {
+      "step": 13,
+      "timestamp": 1.0833,
+      "state": {
+        "eef_xy": [
+          0.37482,
+          0.4993
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.0291,
+          0.01758
+        ],
+        "executed": [
+          0.0291,
+          0.01758
+        ],
+        "gripper_command": 1,
+        "chunk_id": 1,
+        "chunk_offset": 5,
+        "expected_eef_xy": [
+          0.37483,
+          0.49928
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.485
+      }
+    },
+    {
+      "step": 14,
+      "timestamp": 1.1667,
+      "state": {
+        "eef_xy": [
+          0.40392,
+          0.51688
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.0291,
+          0.01758
+        ],
+        "executed": [
+          0.0291,
+          0.01758
+        ],
+        "gripper_command": 1,
+        "chunk_id": 1,
+        "chunk_offset": 6,
+        "expected_eef_xy": [
+          0.40393,
+          0.51686
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.451
+      }
+    },
+    {
+      "step": 15,
+      "timestamp": 1.25,
+      "state": {
+        "eef_xy": [
+          0.43302,
+          0.53446
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.0291,
+          0.01758
+        ],
+        "executed": [
+          0.0291,
+          0.01758
+        ],
+        "gripper_command": 1,
+        "chunk_id": 1,
+        "chunk_offset": 7,
+        "expected_eef_xy": [
+          0.43304,
+          0.53443
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.417
+      }
+    },
+    {
+      "step": 16,
+      "timestamp": 1.3333,
+      "state": {
+        "eef_xy": [
+          0.40349,
+          0.51762
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02953,
+          -0.01684
+        ],
+        "executed": [
+          -0.02953,
+          -0.01684
+        ],
+        "gripper_command": 0,
+        "chunk_id": 2,
+        "chunk_offset": 0,
+        "expected_eef_xy": [
+          0.40349,
+          0.51762
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.45099
+      }
+    },
+    {
+      "step": 17,
+      "timestamp": 1.4167,
+      "state": {
+        "eef_xy": [
+          0.37396,
+          0.50078
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02953,
+          -0.01684
+        ],
+        "executed": [
+          -0.02953,
+          -0.01684
+        ],
+        "gripper_command": 0,
+        "chunk_id": 2,
+        "chunk_offset": 1,
+        "expected_eef_xy": [
+          0.37395,
+          0.50077
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.48497
+      }
+    },
+    {
+      "step": 18,
+      "timestamp": 1.5,
+      "state": {
+        "eef_xy": [
+          0.34443,
+          0.48394
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02953,
+          -0.01684
+        ],
+        "executed": [
+          -0.02953,
+          -0.01684
+        ],
+        "gripper_command": 0,
+        "chunk_id": 2,
+        "chunk_offset": 2,
+        "expected_eef_xy": [
+          0.34442,
+          0.48393
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.51896
+      }
+    },
+    {
+      "step": 19,
+      "timestamp": 1.5833,
+      "state": {
+        "eef_xy": [
+          0.34443,
+          0.48394
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.0,
+          0.0
+        ],
+        "executed": [
+          0.0,
+          0.0
+        ],
+        "gripper_command": 1,
+        "chunk_id": 2,
+        "chunk_offset": 3,
+        "expected_eef_xy": [
+          0.34442,
+          0.48393
+        ],
+        "predicted_holding": true,
+        "mode": "grasp"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.51896
+      }
+    },
+    {
+      "step": 20,
+      "timestamp": 1.6667,
+      "state": {
+        "eef_xy": [
+          0.37362,
+          0.50137
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02919,
+          0.01743
+        ],
+        "executed": [
+          0.02919,
+          0.01743
+        ],
+        "gripper_command": 1,
+        "chunk_id": 2,
+        "chunk_offset": 4,
+        "expected_eef_xy": [
+          0.37361,
+          0.50136
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.48496
+      }
+    },
+    {
+      "step": 21,
+      "timestamp": 1.75,
+      "state": {
+        "eef_xy": [
+          0.40281,
+          0.5188
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02919,
+          0.01743
+        ],
+        "executed": [
+          0.02919,
+          0.01743
+        ],
+        "gripper_command": 1,
+        "chunk_id": 2,
+        "chunk_offset": 5,
+        "expected_eef_xy": [
+          0.4028,
+          0.51879
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.45097
+      }
+    },
+    {
+      "step": 22,
+      "timestamp": 1.8333,
+      "state": {
+        "eef_xy": [
+          0.432,
+          0.53623
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02919,
+          0.01743
+        ],
+        "executed": [
+          0.02919,
+          0.01743
+        ],
+        "gripper_command": 1,
+        "chunk_id": 2,
+        "chunk_offset": 6,
+        "expected_eef_xy": [
+          0.43199,
+          0.53622
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.41697
+      }
+    },
+    {
+      "step": 23,
+      "timestamp": 1.9167,
+      "state": {
+        "eef_xy": [
+          0.46119,
+          0.55366
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02919,
+          0.01743
+        ],
+        "executed": [
+          0.02919,
+          0.01743
+        ],
+        "gripper_command": 1,
+        "chunk_id": 2,
+        "chunk_offset": 7,
+        "expected_eef_xy": [
+          0.46118,
+          0.55365
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.38297
+      }
+    },
+    {
+      "step": 24,
+      "timestamp": 2.0,
+      "state": {
+        "eef_xy": [
+          0.43194,
+          0.53633
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02925,
+          -0.01733
+        ],
+        "executed": [
+          -0.02925,
+          -0.01733
+        ],
+        "gripper_command": 0,
+        "chunk_id": 3,
+        "chunk_offset": 0,
+        "expected_eef_xy": [
+          0.43194,
+          0.53633
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.41697
+      }
+    },
+    {
+      "step": 25,
+      "timestamp": 2.0833,
+      "state": {
+        "eef_xy": [
+          0.40269,
+          0.519
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02925,
+          -0.01733
+        ],
+        "executed": [
+          -0.02925,
+          -0.01733
+        ],
+        "gripper_command": 0,
+        "chunk_id": 3,
+        "chunk_offset": 1,
+        "expected_eef_xy": [
+          0.40269,
+          0.519
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.45097
+      }
+    },
+    {
+      "step": 26,
+      "timestamp": 2.1667,
+      "state": {
+        "eef_xy": [
+          0.37344,
+          0.50167
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02925,
+          -0.01733
+        ],
+        "executed": [
+          -0.02925,
+          -0.01733
+        ],
+        "gripper_command": 0,
+        "chunk_id": 3,
+        "chunk_offset": 2,
+        "expected_eef_xy": [
+          0.37344,
+          0.50166
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.48496
+      }
+    },
+    {
+      "step": 27,
+      "timestamp": 2.25,
+      "state": {
+        "eef_xy": [
+          0.34419,
+          0.48434
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02925,
+          -0.01733
+        ],
+        "executed": [
+          -0.02925,
+          -0.01733
+        ],
+        "gripper_command": 0,
+        "chunk_id": 3,
+        "chunk_offset": 3,
+        "expected_eef_xy": [
+          0.34419,
+          0.48433
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.51896
+      }
+    },
+    {
+      "step": 28,
+      "timestamp": 2.3333,
+      "state": {
+        "eef_xy": [
+          0.34419,
+          0.48434
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.0,
+          0.0
+        ],
+        "executed": [
+          0.0,
+          0.0
+        ],
+        "gripper_command": 1,
+        "chunk_id": 3,
+        "chunk_offset": 4,
+        "expected_eef_xy": [
+          0.34419,
+          0.48433
+        ],
+        "predicted_holding": true,
+        "mode": "grasp"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.51896
+      }
+    },
+    {
+      "step": 29,
+      "timestamp": 2.4167,
+      "state": {
+        "eef_xy": [
+          0.3734,
+          0.50175
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02921,
+          0.01741
+        ],
+        "executed": [
+          0.02921,
+          0.01741
+        ],
+        "gripper_command": 1,
+        "chunk_id": 3,
+        "chunk_offset": 5,
+        "expected_eef_xy": [
+          0.37339,
+          0.50174
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.48496
+      }
+    },
+    {
+      "step": 30,
+      "timestamp": 2.5,
+      "state": {
+        "eef_xy": [
+          0.40261,
+          0.51916
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02921,
+          0.01741
+        ],
+        "executed": [
+          0.02921,
+          0.01741
+        ],
+        "gripper_command": 1,
+        "chunk_id": 3,
+        "chunk_offset": 6,
+        "expected_eef_xy": [
+          0.4026,
+          0.51914
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.45095
+      }
+    },
+    {
+      "step": 31,
+      "timestamp": 2.5833,
+      "state": {
+        "eef_xy": [
+          0.43182,
+          0.53657
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02921,
+          0.01741
+        ],
+        "executed": [
+          0.02921,
+          0.01741
+        ],
+        "gripper_command": 1,
+        "chunk_id": 3,
+        "chunk_offset": 7,
+        "expected_eef_xy": [
+          0.43181,
+          0.53655
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.41695
+      }
+    },
+    {
+      "step": 32,
+      "timestamp": 2.6667,
+      "state": {
+        "eef_xy": [
+          0.40261,
+          0.51918
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02921,
+          -0.01739
+        ],
+        "executed": [
+          -0.02921,
+          -0.01739
+        ],
+        "gripper_command": 0,
+        "chunk_id": 4,
+        "chunk_offset": 0,
+        "expected_eef_xy": [
+          0.40261,
+          0.51918
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.45094
+      }
+    },
+    {
+      "step": 33,
+      "timestamp": 2.75,
+      "state": {
+        "eef_xy": [
+          0.3734,
+          0.50179
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02921,
+          -0.01739
+        ],
+        "executed": [
+          -0.02921,
+          -0.01739
+        ],
+        "gripper_command": 0,
+        "chunk_id": 4,
+        "chunk_offset": 1,
+        "expected_eef_xy": [
+          0.37339,
+          0.50179
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.48494
+      }
+    },
+    {
+      "step": 34,
+      "timestamp": 2.8333,
+      "state": {
+        "eef_xy": [
+          0.34419,
+          0.4844
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02921,
+          -0.01739
+        ],
+        "executed": [
+          -0.02921,
+          -0.01739
+        ],
+        "gripper_command": 0,
+        "chunk_id": 4,
+        "chunk_offset": 2,
+        "expected_eef_xy": [
+          0.34418,
+          0.48439
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.51893
+      }
+    },
+    {
+      "step": 35,
+      "timestamp": 2.9167,
+      "state": {
+        "eef_xy": [
+          0.34419,
+          0.4844
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.0,
+          0.0
+        ],
+        "executed": [
+          0.0,
+          0.0
+        ],
+        "gripper_command": 1,
+        "chunk_id": 4,
+        "chunk_offset": 3,
+        "expected_eef_xy": [
+          0.34418,
+          0.48439
+        ],
+        "predicted_holding": true,
+        "mode": "grasp"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.51893
+      }
+    },
+    {
+      "step": 36,
+      "timestamp": 3.0,
+      "state": {
+        "eef_xy": [
+          0.3734,
+          0.5018
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02921,
+          0.0174
+        ],
+        "executed": [
+          0.02921,
+          0.0174
+        ],
+        "gripper_command": 1,
+        "chunk_id": 4,
+        "chunk_offset": 4,
+        "expected_eef_xy": [
+          0.37338,
+          0.50179
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.48493
+      }
+    },
+    {
+      "step": 37,
+      "timestamp": 3.0833,
+      "state": {
+        "eef_xy": [
+          0.40261,
+          0.5192
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02921,
+          0.0174
+        ],
+        "executed": [
+          0.02921,
+          0.0174
+        ],
+        "gripper_command": 1,
+        "chunk_id": 4,
+        "chunk_offset": 5,
+        "expected_eef_xy": [
+          0.40259,
+          0.5192
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.45093
+      }
+    },
+    {
+      "step": 38,
+      "timestamp": 3.1667,
+      "state": {
+        "eef_xy": [
+          0.43182,
+          0.5366
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02921,
+          0.0174
+        ],
+        "executed": [
+          0.02921,
+          0.0174
+        ],
+        "gripper_command": 1,
+        "chunk_id": 4,
+        "chunk_offset": 6,
+        "expected_eef_xy": [
+          0.4318,
+          0.5366
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.41693
+      }
+    },
+    {
+      "step": 39,
+      "timestamp": 3.25,
+      "state": {
+        "eef_xy": [
+          0.46103,
+          0.554
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02921,
+          0.0174
+        ],
+        "executed": [
+          0.02921,
+          0.0174
+        ],
+        "gripper_command": 1,
+        "chunk_id": 4,
+        "chunk_offset": 7,
+        "expected_eef_xy": [
+          0.46101,
+          0.554
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.38293
+      }
+    },
+    {
+      "step": 40,
+      "timestamp": 3.3333,
+      "state": {
+        "eef_xy": [
+          0.43182,
+          0.5366
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02921,
+          -0.0174
+        ],
+        "executed": [
+          -0.02921,
+          -0.0174
+        ],
+        "gripper_command": 0,
+        "chunk_id": 5,
+        "chunk_offset": 0,
+        "expected_eef_xy": [
+          0.43182,
+          0.5366
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.41693
+      }
+    },
+    {
+      "step": 41,
+      "timestamp": 3.4167,
+      "state": {
+        "eef_xy": [
+          0.40261,
+          0.5192
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02921,
+          -0.0174
+        ],
+        "executed": [
+          -0.02921,
+          -0.0174
+        ],
+        "gripper_command": 0,
+        "chunk_id": 5,
+        "chunk_offset": 1,
+        "expected_eef_xy": [
+          0.40261,
+          0.5192
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.45093
+      }
+    },
+    {
+      "step": 42,
+      "timestamp": 3.5,
+      "state": {
+        "eef_xy": [
+          0.3734,
+          0.5018
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02921,
+          -0.0174
+        ],
+        "executed": [
+          -0.02921,
+          -0.0174
+        ],
+        "gripper_command": 0,
+        "chunk_id": 5,
+        "chunk_offset": 2,
+        "expected_eef_xy": [
+          0.3734,
+          0.5018
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.48493
+      }
+    },
+    {
+      "step": 43,
+      "timestamp": 3.5833,
+      "state": {
+        "eef_xy": [
+          0.34419,
+          0.4844
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02921,
+          -0.0174
+        ],
+        "executed": [
+          -0.02921,
+          -0.0174
+        ],
+        "gripper_command": 0,
+        "chunk_id": 5,
+        "chunk_offset": 3,
+        "expected_eef_xy": [
+          0.34419,
+          0.48441
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.51893
+      }
+    },
+    {
+      "step": 44,
+      "timestamp": 3.6667,
+      "state": {
+        "eef_xy": [
+          0.34419,
+          0.4844
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.0,
+          0.0
+        ],
+        "executed": [
+          0.0,
+          0.0
+        ],
+        "gripper_command": 1,
+        "chunk_id": 5,
+        "chunk_offset": 4,
+        "expected_eef_xy": [
+          0.34419,
+          0.48441
+        ],
+        "predicted_holding": true,
+        "mode": "grasp"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.51893
+      }
+    },
+    {
+      "step": 45,
+      "timestamp": 3.75,
+      "state": {
+        "eef_xy": [
+          0.3734,
+          0.5018
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02921,
+          0.0174
+        ],
+        "executed": [
+          0.02921,
+          0.0174
+        ],
+        "gripper_command": 1,
+        "chunk_id": 5,
+        "chunk_offset": 5,
+        "expected_eef_xy": [
+          0.3734,
+          0.50181
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.48493
+      }
+    },
+    {
+      "step": 46,
+      "timestamp": 3.8333,
+      "state": {
+        "eef_xy": [
+          0.40261,
+          0.5192
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02921,
+          0.0174
+        ],
+        "executed": [
+          0.02921,
+          0.0174
+        ],
+        "gripper_command": 1,
+        "chunk_id": 5,
+        "chunk_offset": 6,
+        "expected_eef_xy": [
+          0.4026,
+          0.51921
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.45093
+      }
+    },
+    {
+      "step": 47,
+      "timestamp": 3.9167,
+      "state": {
+        "eef_xy": [
+          0.43182,
+          0.5366
+        ],
+        "gripper_closed": 1,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          0.02921,
+          0.0174
+        ],
+        "executed": [
+          0.02921,
+          0.0174
+        ],
+        "gripper_command": 1,
+        "chunk_id": 5,
+        "chunk_offset": 7,
+        "expected_eef_xy": [
+          0.43181,
+          0.53661
+        ],
+        "predicted_holding": true,
+        "mode": "transport"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 1,
+        "distance_to_target": 0.41693
+      }
+    },
+    {
+      "step": 48,
+      "timestamp": 4.0,
+      "state": {
+        "eef_xy": [
+          0.40261,
+          0.5192
+        ],
+        "gripper_closed": 0,
+        "holding": false
+      },
+      "observation": {
+        "object_xy": [
+          0.32,
+          0.47
+        ],
+        "language_instruction": "Place the red block into the blue tray."
+      },
+      "world": {
+        "object_xy": [
+          0.47,
+          0.515
+        ],
+        "target_xy": [
+          0.79,
+          0.75
+        ]
+      },
+      "action": {
+        "predicted": [
+          -0.02921,
+          -0.0174
+        ],
+        "executed": [
+          -0.02921,
+          -0.0174
+        ],
+        "gripper_command": 0,
+        "chunk_id": 6,
+        "chunk_offset": 0,
+        "expected_eef_xy": [
+          0.40261,
+          0.5192
+        ],
+        "predicted_holding": false,
+        "mode": "approach"
+      },
+      "signals": {
+        "translation_error": 0.0,
+        "object_observation_error": 0.156605,
+        "grasp_state_mismatch": 0,
+        "distance_to_target": 0.45093
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "id": 0,
+      "start_step": 0,
+      "observed_object_xy": [
+        0.32,
+        0.47
+      ],
+      "predictions": [
+        {
+          "offset": 0,
+          "command": [
+            0.01696,
+            0.02947
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.14696,
+            0.16947
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 1,
+          "command": [
+            0.01696,
+            0.02947
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.16393,
+            0.19893
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 2,
+          "command": [
+            0.01696,
+            0.02947
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.18089,
+            0.2284
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 3,
+          "command": [
+            0.01696,
+            0.02947
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.19786,
+            0.25786
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 4,
+          "command": [
+            0.01696,
+            0.02947
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.21482,
+            0.28733
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 5,
+          "command": [
+            0.01696,
+            0.02947
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.23179,
+            0.31679
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 6,
+          "command": [
+            0.01696,
+            0.02947
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.24875,
+            0.34626
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 7,
+          "command": [
+            0.01696,
+            0.02947
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.26572,
+            0.37572
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start_step": 8,
+      "observed_object_xy": [
+        0.32,
+        0.47
+      ],
+      "predictions": [
+        {
+          "offset": 0,
+          "command": [
+            0.01698,
+            0.02946
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.28266,
+            0.40522
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 1,
+          "command": [
+            0.01698,
+            0.02946
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.29964,
+            0.43467
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 2,
+          "command": [
+            0.01698,
+            0.02946
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.31662,
+            0.46413
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 3,
+          "command": [
+            0.0,
+            0.0
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.31662,
+            0.46413
+          ],
+          "predicted_holding": true,
+          "mode": "grasp"
+        },
+        {
+          "offset": 4,
+          "command": [
+            0.0291,
+            0.01758
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.34572,
+            0.48171
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 5,
+          "command": [
+            0.0291,
+            0.01758
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.37483,
+            0.49928
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 6,
+          "command": [
+            0.0291,
+            0.01758
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.40393,
+            0.51686
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 7,
+          "command": [
+            0.0291,
+            0.01758
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.43304,
+            0.53443
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start_step": 16,
+      "observed_object_xy": [
+        0.32,
+        0.47
+      ],
+      "predictions": [
+        {
+          "offset": 0,
+          "command": [
+            -0.02953,
+            -0.01684
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.40349,
+            0.51762
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 1,
+          "command": [
+            -0.02953,
+            -0.01684
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.37395,
+            0.50077
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 2,
+          "command": [
+            -0.02953,
+            -0.01684
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.34442,
+            0.48393
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 3,
+          "command": [
+            0.0,
+            0.0
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.34442,
+            0.48393
+          ],
+          "predicted_holding": true,
+          "mode": "grasp"
+        },
+        {
+          "offset": 4,
+          "command": [
+            0.02919,
+            0.01743
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.37361,
+            0.50136
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 5,
+          "command": [
+            0.02919,
+            0.01743
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.4028,
+            0.51879
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 6,
+          "command": [
+            0.02919,
+            0.01743
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.43199,
+            0.53622
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 7,
+          "command": [
+            0.02919,
+            0.01743
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.46118,
+            0.55365
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start_step": 24,
+      "observed_object_xy": [
+        0.32,
+        0.47
+      ],
+      "predictions": [
+        {
+          "offset": 0,
+          "command": [
+            -0.02925,
+            -0.01733
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.43194,
+            0.53633
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 1,
+          "command": [
+            -0.02925,
+            -0.01733
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.40269,
+            0.519
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 2,
+          "command": [
+            -0.02925,
+            -0.01733
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.37344,
+            0.50166
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 3,
+          "command": [
+            -0.02925,
+            -0.01733
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.34419,
+            0.48433
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 4,
+          "command": [
+            0.0,
+            0.0
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.34419,
+            0.48433
+          ],
+          "predicted_holding": true,
+          "mode": "grasp"
+        },
+        {
+          "offset": 5,
+          "command": [
+            0.02921,
+            0.01741
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.37339,
+            0.50174
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 6,
+          "command": [
+            0.02921,
+            0.01741
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.4026,
+            0.51914
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 7,
+          "command": [
+            0.02921,
+            0.01741
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.43181,
+            0.53655
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start_step": 32,
+      "observed_object_xy": [
+        0.32,
+        0.47
+      ],
+      "predictions": [
+        {
+          "offset": 0,
+          "command": [
+            -0.02921,
+            -0.01739
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.40261,
+            0.51918
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 1,
+          "command": [
+            -0.02921,
+            -0.01739
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.37339,
+            0.50179
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 2,
+          "command": [
+            -0.02921,
+            -0.01739
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.34418,
+            0.48439
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 3,
+          "command": [
+            0.0,
+            0.0
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.34418,
+            0.48439
+          ],
+          "predicted_holding": true,
+          "mode": "grasp"
+        },
+        {
+          "offset": 4,
+          "command": [
+            0.02921,
+            0.0174
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.37338,
+            0.50179
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 5,
+          "command": [
+            0.02921,
+            0.0174
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.40259,
+            0.5192
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 6,
+          "command": [
+            0.02921,
+            0.0174
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.4318,
+            0.5366
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 7,
+          "command": [
+            0.02921,
+            0.0174
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.46101,
+            0.554
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start_step": 40,
+      "observed_object_xy": [
+        0.32,
+        0.47
+      ],
+      "predictions": [
+        {
+          "offset": 0,
+          "command": [
+            -0.02921,
+            -0.0174
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.43182,
+            0.5366
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 1,
+          "command": [
+            -0.02921,
+            -0.0174
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.40261,
+            0.5192
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 2,
+          "command": [
+            -0.02921,
+            -0.0174
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.3734,
+            0.5018
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 3,
+          "command": [
+            -0.02921,
+            -0.0174
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.34419,
+            0.48441
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 4,
+          "command": [
+            0.0,
+            0.0
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.34419,
+            0.48441
+          ],
+          "predicted_holding": true,
+          "mode": "grasp"
+        },
+        {
+          "offset": 5,
+          "command": [
+            0.02921,
+            0.0174
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.3734,
+            0.50181
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 6,
+          "command": [
+            0.02921,
+            0.0174
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.4026,
+            0.51921
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 7,
+          "command": [
+            0.02921,
+            0.0174
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.43181,
+            0.53661
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start_step": 48,
+      "observed_object_xy": [
+        0.32,
+        0.47
+      ],
+      "predictions": [
+        {
+          "offset": 0,
+          "command": [
+            -0.02921,
+            -0.0174
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.40261,
+            0.5192
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 1,
+          "command": [
+            -0.02921,
+            -0.0174
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.3734,
+            0.5018
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 2,
+          "command": [
+            -0.02921,
+            -0.0174
+          ],
+          "grip": 0,
+          "predicted_xy": [
+            0.34419,
+            0.48441
+          ],
+          "predicted_holding": false,
+          "mode": "approach"
+        },
+        {
+          "offset": 3,
+          "command": [
+            0.0,
+            0.0
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.34419,
+            0.48441
+          ],
+          "predicted_holding": true,
+          "mode": "grasp"
+        },
+        {
+          "offset": 4,
+          "command": [
+            0.02921,
+            0.0174
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.3734,
+            0.50181
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 5,
+          "command": [
+            0.02921,
+            0.0174
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.4026,
+            0.51921
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 6,
+          "command": [
+            0.02921,
+            0.0174
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.43181,
+            0.53661
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        },
+        {
+          "offset": 7,
+          "command": [
+            0.02921,
+            0.0174
+          ],
+          "grip": 1,
+          "predicted_xy": [
+            0.46102,
+            0.55401
+          ],
+          "predicted_holding": true,
+          "mode": "transport"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "step": 0,
+      "type": "plan",
+      "message": "Policy replanned 8-step action chunk."
+    },
+    {
+      "step": 0,
+      "type": "phase",
+      "message": "Controller phase: approach"
+    },
+    {
+      "step": 8,
+      "type": "plan",
+      "message": "Policy replanned 8-step action chunk."
+    },
+    {
+      "step": 9,
+      "type": "fault",
+      "message": "Object unexpectedly shifted; policy perception remains stale."
+    },
+    {
+      "step": 11,
+      "type": "warning",
+      "message": "Grasp missed: observed object position differed from world state."
+    },
+    {
+      "step": 11,
+      "type": "phase",
+      "message": "Controller phase: grasp"
+    },
+    {
+      "step": 12,
+      "type": "phase",
+      "message": "Controller phase: transport"
+    },
+    {
+      "step": 16,
+      "type": "plan",
+      "message": "Policy replanned 8-step action chunk."
+    },
+    {
+      "step": 16,
+      "type": "phase",
+      "message": "Controller phase: approach"
+    },
+    {
+      "step": 19,
+      "type": "warning",
+      "message": "Grasp missed: observed object position differed from world state."
+    },
+    {
+      "step": 19,
+      "type": "phase",
+      "message": "Controller phase: grasp"
+    },
+    {
+      "step": 20,
+      "type": "phase",
+      "message": "Controller phase: transport"
+    },
+    {
+      "step": 24,
+      "type": "plan",
+      "message": "Policy replanned 8-step action chunk."
+    },
+    {
+      "step": 24,
+      "type": "phase",
+      "message": "Controller phase: approach"
+    },
+    {
+      "step": 28,
+      "type": "warning",
+      "message": "Grasp missed: observed object position differed from world state."
+    },
+    {
+      "step": 28,
+      "type": "phase",
+      "message": "Controller phase: grasp"
+    },
+    {
+      "step": 29,
+      "type": "phase",
+      "message": "Controller phase: transport"
+    },
+    {
+      "step": 32,
+      "type": "plan",
+      "message": "Policy replanned 8-step action chunk."
+    },
+    {
+      "step": 32,
+      "type": "phase",
+      "message": "Controller phase: approach"
+    },
+    {
+      "step": 35,
+      "type": "warning",
+      "message": "Grasp missed: observed object position differed from world state."
+    },
+    {
+      "step": 35,
+      "type": "phase",
+      "message": "Controller phase: grasp"
+    },
+    {
+      "step": 36,
+      "type": "phase",
+      "message": "Controller phase: transport"
+    },
+    {
+      "step": 40,
+      "type": "plan",
+      "message": "Policy replanned 8-step action chunk."
+    },
+    {
+      "step": 40,
+      "type": "phase",
+      "message": "Controller phase: approach"
+    },
+    {
+      "step": 44,
+      "type": "warning",
+      "message": "Grasp missed: observed object position differed from world state."
+    },
+    {
+      "step": 44,
+      "type": "phase",
+      "message": "Controller phase: grasp"
+    },
+    {
+      "step": 45,
+      "type": "phase",
+      "message": "Controller phase: transport"
+    },
+    {
+      "step": 48,
+      "type": "plan",
+      "message": "Policy replanned 8-step action chunk."
+    },
+    {
+      "step": 48,
+      "type": "phase",
+      "message": "Controller phase: approach"
+    },
+    {
+      "step": 48,
+      "type": "warning",
+      "message": "Episode timed out without successful delivery."
+    }
+  ]
+}

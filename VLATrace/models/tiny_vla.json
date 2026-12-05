@@ -1,0 +1,36 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_ce": 6.1599,
+      "train_xy_mae": 0.18488
+    },
+    {
+      "epoch": 2,
+      "train_ce": 3.885,
+      "train_xy_mae": 0.02906
+    },
+    {
+      "epoch": 3,
+      "train_ce": 3.1641,
+      "train_xy_mae": 0.00125
+    },
+    {
+      "epoch": 4,
+      "train_ce": 3.132,
+      "train_xy_mae": 0.00022
+    },
+    {
+      "epoch": 5,
+      "train_ce": 3.1306,
+      "train_xy_mae": 0.00013
+    },
+    {
+      "epoch": 6,
+      "train_ce": 3.1305,
+      "train_xy_mae": 0.0001
+    }
+  ],
+  "scenes": 450,
+  "seed": 4
+}

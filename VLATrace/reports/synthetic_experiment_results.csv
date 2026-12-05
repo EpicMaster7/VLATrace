@@ -1,0 +1,6 @@
+id,scenario,outcome,steps,duration_s,chunks,mean_action_gap,max_observation_gap,dtw_mean_distance_to_clean,dtw_divergence_heuristic_step,first_diagnostic,first_flag_step
+clean,Nominal pick-and-place,success,28,2.33,4,0.0,0.0,0.0,,No flagged anomalies,0
+repeat,Repeat trial · slight noise,success,29,2.42,4,0.0009,0.0,0.00492,,No flagged anomalies,0
+shift,Failure · stale perception,failure,49,4.08,7,0.0,0.1566,0.15727,9,Observation / world mismatch,9
+lag,Failure · actuator lag,failure,49,4.08,7,0.00887,0.0,0.03007,,Command / execution mismatch,20
+recovery,Recovery · refreshed perception,success,28,2.33,5,0.0,0.0,0.04606,9,No flagged anomalies,0

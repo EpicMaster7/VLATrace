@@ -1,0 +1,33 @@
+ROLLOUT LAB: VCG MIDPOINT PROTOTYPE
+===================================
+
+FASTEST: Open offline-demo.html in Chrome, Firefox, or Safari.
+It is a self-contained, no-server interactive demo.
+
+60-SECOND DEMO:
+1. Select "Failure - stale perception" (default).
+2. In Diagnostic findings, click "Observation / world mismatch" -> STEP 9.
+3. Scrub toward STEP 16. Yellow dashed ring = perceived object position;
+   orange square = actual object location in the synthetic world.
+4. Point out predicted action chunk, planned/actual holding disagreement,
+   observation gap, and comparison with the successful reference.
+5. Switch to "Failure - actuator lag" and jump to STEP 20.
+   The command vs executed action gap rises while observation gap remains zero.
+
+DISCLOSE CLEARLY:
+- Implemented: 2D kinematic simulation, handwritten chunked controller,
+  action/observation recorder, replay UI, DTW alignment, simple diagnostics.
+- Not yet: pretrained VLA, LIBERO/3D physics, real camera video, robot hardware.
+- Synthetic demonstration episodes, not model evaluation results.
+
+FULL BACKEND (OPTIONAL):
+  cd vla-rollout-lab
+  python -m venv .venv
+  source .venv/bin/activate
+  pip install -r requirements.txt
+  python -m uvicorn app.server:app --port 8000
+  Open http://127.0.0.1:8000/
+
+Run tests from the repository root:
+  pip install pytest httpx
+  python -m pytest -q

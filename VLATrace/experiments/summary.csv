@@ -1,0 +1,7 @@
+condition,label,successes,trials,success_rate,ci95_low,ci95_high,mean_steps
+nominal,Nominal,32,32,1.0,0.8928,1.0,16.91
+shift,Object moved / fresh image,32,32,1.0,0.8928,1.0,18.88
+stale_camera,Frozen camera,14,32,0.4375,0.2817,0.6067,41.53
+language_ablation,Wrong instruction,8,32,0.25,0.1325,0.4211,50.94
+camera_blackout,No visual input,0,32,0.0,0.0,0.1072,62.0
+lag,Actuator lag,32,32,1.0,0.8928,1.0,24.0

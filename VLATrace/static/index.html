@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Rollout Lab · Policy Debugger</title><link rel="stylesheet" href="/static/styles.css"></head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brandglyph"><span></span><span></span><span></span><span></span></div><div><strong>rollout<span class="accent">lab</span></strong><small>EMBODIED AI TOOLING</small></div></div>
+    <div class="workspace"><span class="dot cyan"></span> DEV WORKSPACE <span class="caret">⌄</span></div>
+    <div class="sideheading">WORKSPACE</div>
+    <div class="navactive"><span class="navico">▦</span> Rollout explorer <span class="hotkey">⌘1</span></div>
+    <div class="navfaded"><span class="navico">⌁</span> Compare episodes <span class="muted tiny">ACTIVE</span></div>
+    <div class="sideheading runs-title">EPISODES <span id="runCount" class="count">04</span></div>
+    <div id="episodeList" class="episodes"></div>
+    <div class="sidebottom">
+       <div class="scopeBox"><span class="pulsedot"></span> <b>Two control stacks</b><p>Midpoint: scripted 2D controller. New: supervised RGB + language waypoint model driving the same simulator. Neither uses pretrained SmolVLA or MuJoCo.</p></div>
+       <button class="outline full" id="importBtn">＋ Import episode JSON</button><input type="file" id="importInput" accept=".json,application/json" hidden>
+       <div class="sidefoot"><span>Rollout Lab <b>v0.2</b></span><span>Local demo</span></div>
+    </div>
+  </aside>
+  <main class="content">
+    <header class="topbar"><div class="crumb">Workspace <span> / </span> Rollout explorer <span> / </span> <b id="crumbTitle">Stale perception</b></div><div class="topright"><span class="pill spec">◆ PROTOTYPE</span><span class="pill synthetic">SIMULATED DATA</span><button class="outline mini" id="downloadBtn">↓ Export JSON</button></div></header>
+    <div class="pagebody">
+      <div class="eyebrow"><span class="greenled"></span> DEBUG SESSION <span class="separator">/</span> MANIPULATION · PICK & PLACE</div>
+      <div class="headingrow"><div><h1>Policy execution debugger</h1><p class="lede">Reconstruct action intent, inspect execution, and diagnose failed robot trajectories.</p></div><span id="outcomeBadge" class="bigStatus fail">● FAILED EPISODE</span></div>
+      <section class="vla-results" id="vlaResults" style="display:none">
+        <div class="vla-results-header"><strong>LEARNED-POLICY EVALUATION</strong><span>32 deterministic trials per condition · custom 2D simulator</span></div>
+        <div class="vla-results-grid">
+           <div><small>NOMINAL</small><strong>32 / 32</strong><span>100% completed</span></div>
+           <div><small>FRESH CAMERA + SHIFT</small><strong>32 / 32</strong><span>100% completed</span></div>
+           <div><small>FROZEN CAMERA</small><strong>14 / 32</strong><span>44% completed</span></div>
+           <div><small>WRONG INSTRUCTION</small><strong>8 / 32</strong><span>25% completed</span></div>
+           <div><small>CAMERA BLACKOUT</small><strong>0 / 32</strong><span>0% completed</span></div>
+        </div>
+      </section>
+      <section class="stats"><article><div class="statlabel">ACTIVE RUN <span class="staticon">↗</span></div><div class="statvalue" id="statFrames">—</div><div class="statdetail">Recorded steps</div></article><article><div class="statlabel">ACTION CHUNKS <span class="staticon">◇</span></div><div class="statvalue" id="statChunks">—</div><div class="statdetail">Predicted per chunk</div></article><article><div class="statlabel">MEAN ACTION GAP <span class="staticon">⦿</span></div><div class="statvalue" id="statGap">—</div><div class="statdetail">Command vs. applied movement</div></article><article><div class="statlabel">ALIGNED DISTANCE <span class="staticon">⌁</span></div><div class="statvalue" id="statAligned">—</div><div class="statdetail">vs. nominal successful run</div></article></section>
+      <div class="maincolumns">
+        <section class="panel scene-panel"><div class="panelhead"><div><span class="panelindex">01</span><h2>Observation playback</h2><span class="helptxt">Simulator ground truth + policy camera observation</span></div><div class="headright"><span class="pill less">XY PLANE</span><span class="pill less" id="timeInfo">t = 0.00s</span></div></div>
+            <div class="scene-wrap"><canvas id="scene" width="950" height="570"></canvas><div id="cameraWindow" class="camera-window" style="display:none"><div>POLICY RGB CAMERA <span>40×40</span></div><img id="cameraFrame" alt="RGB observation fed to the policy"/></div><div class="sceneTag">SIMULATED WORKSPACE <span>•</span> 12 FPS</div><div class="sceneLegend"><span><i class="legend-dot teal"></i> End effector</span><span><i class="legend-dot purple"></i> Predicted chunk</span><span><i class="legend-dot light"></i> Reference trajectory</span><span><i class="legend-dot orange"></i> Target object</span></div></div>
+            <div class="playback"><div class="playerTop"><button id="playButton" class="playButton" title="Play/Pause">▶</button><button id="stepBack" class="transport" title="Previous frame">◂│</button><button id="stepFwd" class="transport" title="Next frame">│▸</button><span id="stepLabel" class="mono">STEP 0 / 48</span><span class="grow"></span><span id="phaseBadge" class="phase">APPROACH</span><span class="mono dim" id="playerTime">0.00 / 4.08s</span></div><input type="range" min="0" max="48" value="0" step="1" id="scrubber" aria-label="Seek frame"><div class="ruler"><span>0s</span><span id="rulerMid">2s</span><span id="rulerEnd">4s</span></div></div>
+        </section>
+        <section class="panel action-panel"><div class="panelhead"><div><span class="panelindex">02</span><h2>Action chunk inspector</h2></div><div class="headright"><span class="pill purplepill" id="chunkName">CHUNK #00</span></div></div>
+          <div class="actionInfo"><div><small>LANGUAGE INSTRUCTION</small><p id="languageInstruction">“Place the red block into the blue tray.”</p></div></div>
+          <div class="chunkTitle"><span>PLANNED ACTIONS</span><span class="mono dim">Δx / Δy · NORMALIZED</span></div><div class="tablewrapper"><table class="cmdtable"><thead><tr><th>STEP</th><th>ΔX</th><th>ΔY</th><th>MODE</th></tr></thead><tbody id="actionRows"></tbody></table></div>
+          <div class="measureTitle">AT CURRENT STEP</div><div class="measureCards"><div><small>COMMANDED Δ</small><strong id="cmdXY" class="mono">0.000, 0.000</strong></div><div><small>EXECUTED Δ</small><strong id="execXY" class="mono">0.000, 0.000</strong></div></div>
+          <div id="vlaTelemetry" class="policy-telemetry" style="display:none"></div><div class="signalFoot"><span>Predicted holding</span><strong id="planHolding">No</strong><span>Actual holding</span><strong id="actualHolding">No</strong></div>
+        </section>
+      </div>
+      <div class="lowercolumns">
+        <section class="panel chart-panel"><div class="panelhead"><div><span class="panelindex">03</span><h2>Signal diagnostics</h2><span class="helptxt">Model grounding & action execution gaps</span></div><div class="headright"><span class="pill less">HEURISTIC FLAGS</span></div></div><div class="chartLegend"><span><i class="legend-line error1"></i> Action execution gap</span><span><i class="legend-line error2"></i> Observation / grounding gap</span></div><div class="chartContainer"><svg id="signalChart" viewBox="0 0 720 238" role="img" aria-label="Diagnostics signal plot"></svg></div><div class="chartAxis">CONTROL STEP →</div>
+        </section>
+        <section class="panel compare-panel"><div class="panelhead"><div><span class="panelindex">04</span><h2>Rollout comparison</h2></div><div class="headright"><span class="pill purplepill">DTW ALIGNMENT</span></div></div>
+            <div class="reference"><span>REFERENCE RUN</span><select id="referenceSelect" aria-label="Reference successful episode"></select></div>
+            <div class="compareScores"><div><small>REFERENCE</small><strong id="referenceStatus" class="okay">SUCCESS</strong></div><div><small>CURRENT RUN</small><strong id="queryStatus" class="bad">FAILURE</strong></div><div><small>FIRST FLAGGED DIVERGENCE</small><strong id="divergenceStep" class="mono">—</strong></div></div>
+            <div class="compareChartWrap"><svg id="compareChart" viewBox="0 0 540 125" role="img" aria-label="Aligned state distance over time"></svg></div>
+            <p class="fineprint">DTW aligns runs with different pacing. Divergence is a threshold-based heuristic, not proven causal attribution.</p>
+        </section>
+      </div>
+      <section class="panel diagnostic-panel"><div class="panelhead"><div><span class="panelindex">05</span><h2>Diagnostic findings</h2><span class="helptxt">Inspect the first detected inconsistency</span></div><div class="headright"><span class="pill less" id="faultTag">FAULT INJECTION</span></div></div><div id="diagnostics" class="diagnostics"></div></section>
+      <div class="footerNote">ROLL OUT LAB / FINAL PROOF OF CONCEPT <span>·</span> Scripts and learned-policy experiments use a custom simplified 2D simulator. The camera images are rendered, not real. The learned policy is small and task-specific, not SmolVLA/LIBERO.</div>
+    </div>
+  </main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="/static/app.js"></script>
+</body></html>
